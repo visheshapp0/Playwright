@@ -1,0 +1,7 @@
+{
+  "employees": [
+    { "name": "Aryan", "salary": 50000 },
+    { "name": "Yudi", "salary": 60000 },
+    { "name": "Ankit", "salary": 70000 }
+  ]
+}
